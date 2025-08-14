@@ -1,0 +1,16 @@
+C:\Users\renef\Documents\TallerPractico FC250417\bin\Debug\net8.0-windows\TallerPractico FC250417.exe
+C:\Users\renef\Documents\TallerPractico FC250417\bin\Debug\net8.0-windows\TallerPractico FC250417.deps.json
+C:\Users\renef\Documents\TallerPractico FC250417\bin\Debug\net8.0-windows\TallerPractico FC250417.runtimeconfig.json
+C:\Users\renef\Documents\TallerPractico FC250417\bin\Debug\net8.0-windows\TallerPractico FC250417.dll
+C:\Users\renef\Documents\TallerPractico FC250417\bin\Debug\net8.0-windows\TallerPractico FC250417.pdb
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico_FC250417.Estudiantes.resources
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.csproj.GenerateResource.cache
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.AssemblyInfoInputs.cache
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.AssemblyInfo.cs
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.csproj.CoreCompileInputs.cache
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.dll
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\refint\TallerPractico FC250417.dll
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.pdb
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\TallerPractico FC250417.genruntimeconfig.cache
+C:\Users\renef\Documents\TallerPractico FC250417\obj\Debug\net8.0-windows\ref\TallerPractico FC250417.dll
